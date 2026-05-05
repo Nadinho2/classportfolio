@@ -1,0 +1,157 @@
+/* ====================== 
+   NADINHO PORTFOLIO - CUSTOM CSS
+   ====================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --primary: 139 92 246;     /* Violet */
+    --primary-rgb: 139, 92, 246;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    color: #e2e8f0;
+    background-color: #0f172a;
+}
+
+/* Typography */
+.heading-font {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.1;
+}
+
+/* Header */
+header {
+    backdrop-filter: blur(12px);
+}
+
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: rgb(var(--primary));
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover:after {
+    width: 100%;
+}
+
+/* Hero */
+.hero-bg {
+    background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+}
+
+/* Section Titles */
+.section-title {
+    position: relative;
+    display: inline-block;
+}
+
+.section-title:after {
+    content: '';
+    position: absolute;
+    width: 65px;
+    height: 4px;
+    background: rgb(var(--primary));
+    bottom: -10px;
+    left: 0;
+    border-radius: 9999px;
+}
+
+/* Project Cards */
+.project-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+}
+
+/* Skill Cards */
+.skill-card {
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    border-color: rgb(var(--primary));
+    transform: translateY(-4px);
+}
+
+/* Buttons */
+.btn-primary {
+    background: rgb(var(--primary));
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #7c3aed;
+    transform: scale(1.05);
+}
+
+/* Form Styling */
+input, textarea {
+    background: #1e2937;
+    border: 1px solid #334155;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: rgb(var(--primary));
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+/* Utility Classes */
+.glass {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(12px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2.25rem;
+    }
+}
+
+/* Scroll Smooth */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
